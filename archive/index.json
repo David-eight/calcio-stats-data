@@ -1,0 +1,894 @@
+{
+ "v": 1,
+ "built": "2026-12-14 14:35",
+ "note": "Archivio stagioni passate. Gli id sono quelli originali FotMob. Nell'app le coppe UEFA (42, 73, 10216) usano id spostati: id_app = lega*10000000 + id_fotmob (campo app_id_shift di ogni file).",
+ "idmap": {
+  "uefa": [
+   42,
+   73,
+   10216
+  ],
+  "offset": 10000000,
+  "rule": "id_app = lid*10000000 + id_fotmob per lid in uefa; altrimenti id_app = id_fotmob"
+ },
+ "seasons": [
+  {
+   "key": "2024-25",
+   "labels": {
+    "10216": "2024/2025",
+    "140": "2024/2025",
+    "146": "2024/2025",
+    "40": "2024/2025",
+    "42": "2024/2025",
+    "47": "2024/2025",
+    "48": "2024/2025",
+    "53": "2024/2025",
+    "54": "2024/2025",
+    "55": "2024/2025",
+    "57": "2024/2025",
+    "61": "2024/2025",
+    "71": "2024/2025",
+    "73": "2024/2025",
+    "86": "2024/2025",
+    "87": "2024/2025"
+   },
+   "competitions": [
+    {
+     "lid": 10216,
+     "name": "Conference League",
+     "season": "2024/2025",
+     "file": "archive/2024-25/10216.json",
+     "bytes": 196720,
+     "gz": 62336,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 153,
+      "finished": 153,
+      "details": 153,
+      "players": 883,
+      "teams": 36,
+      "xg_match_coverage": 0.463,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 140,
+     "name": "Segunda División",
+     "season": "2024/2025",
+     "file": "archive/2024-25/140.json",
+     "bytes": 234371,
+     "gz": 65309,
+     "nd": [
+      "heatmap",
+      "xg"
+     ],
+     "cov": {
+      "matches": 468,
+      "finished": 468,
+      "details": 468,
+      "players": 664,
+      "teams": 22,
+      "xg_match_coverage": 0.003,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 146,
+     "name": "2. Bundesliga",
+     "season": "2024/2025",
+     "file": "archive/2024-25/146.json",
+     "bytes": 169842,
+     "gz": 52005,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 523,
+      "teams": 18,
+      "xg_match_coverage": 0.481,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 40,
+     "name": "Pro League",
+     "season": "2024/2025",
+     "file": "archive/2024-25/40.json",
+     "bytes": 169094,
+     "gz": 51324,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 313,
+      "finished": 313,
+      "details": 313,
+      "players": 505,
+      "teams": 16,
+      "xg_match_coverage": 0.466,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 42,
+     "name": "Champions League",
+     "season": "2024/2025",
+     "file": "archive/2024-25/42.json",
+     "bytes": 205191,
+     "gz": 66456,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 189,
+      "finished": 189,
+      "details": 189,
+      "players": 879,
+      "teams": 36,
+      "xg_match_coverage": 0.455,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 47,
+     "name": "Premier League",
+     "season": "2024/2025",
+     "file": "archive/2024-25/47.json",
+     "bytes": 192659,
+     "gz": 58618,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 562,
+      "teams": 20,
+      "xg_match_coverage": 0.46,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 48,
+     "name": "Championship",
+     "season": "2024/2025",
+     "file": "archive/2024-25/48.json",
+     "bytes": 266337,
+     "gz": 78493,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 557,
+      "finished": 557,
+      "details": 557,
+      "players": 738,
+      "teams": 24,
+      "xg_match_coverage": 0.446,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 53,
+     "name": "Ligue 1",
+     "season": "2024/2025",
+     "file": "archive/2024-25/53.json",
+     "bytes": 172645,
+     "gz": 53014,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 542,
+      "teams": 18,
+      "xg_match_coverage": 0.456,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 54,
+     "name": "Bundesliga",
+     "season": "2024/2025",
+     "file": "archive/2024-25/54.json",
+     "bytes": 161772,
+     "gz": 50229,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 481,
+      "teams": 18,
+      "xg_match_coverage": 0.459,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 55,
+     "name": "Serie A",
+     "season": "2024/2025",
+     "file": "archive/2024-25/55.json",
+     "bytes": 200202,
+     "gz": 61031,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 600,
+      "teams": 20,
+      "xg_match_coverage": 0.446,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 57,
+     "name": "Eredivisie",
+     "season": "2024/2025",
+     "file": "archive/2024-25/57.json",
+     "bytes": 170881,
+     "gz": 52359,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 309,
+      "finished": 309,
+      "details": 309,
+      "players": 523,
+      "teams": 18,
+      "xg_match_coverage": 0.464,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 61,
+     "name": "Liga Portugal",
+     "season": "2024/2025",
+     "file": "archive/2024-25/61.json",
+     "bytes": 177960,
+     "gz": 53869,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 569,
+      "teams": 18,
+      "xg_match_coverage": 0.44,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 71,
+     "name": "Süper Lig",
+     "season": "2024/2025",
+     "file": "archive/2024-25/71.json",
+     "bytes": 186675,
+     "gz": 57009,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 342,
+      "finished": 342,
+      "details": 342,
+      "players": 582,
+      "teams": 19,
+      "xg_match_coverage": 0.458,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 73,
+     "name": "Europa League",
+     "season": "2024/2025",
+     "file": "archive/2024-25/73.json",
+     "bytes": 211607,
+     "gz": 67923,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 189,
+      "finished": 189,
+      "details": 189,
+      "players": 914,
+      "teams": 36,
+      "xg_match_coverage": 0.467,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 86,
+     "name": "Serie B",
+     "season": "2024/2025",
+     "file": "archive/2024-25/86.json",
+     "bytes": 203199,
+     "gz": 57613,
+     "nd": [
+      "heatmap",
+      "xg"
+     ],
+     "cov": {
+      "matches": 392,
+      "finished": 389,
+      "details": 389,
+      "players": 590,
+      "teams": 20,
+      "xg_match_coverage": 0.006,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 87,
+     "name": "LaLiga",
+     "season": "2024/2025",
+     "file": "archive/2024-25/87.json",
+     "bytes": 198176,
+     "gz": 60146,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 590,
+      "teams": 20,
+      "xg_match_coverage": 0.438,
+      "leaderboards": 33
+     }
+    }
+   ],
+   "gz_total": 947734,
+   "bytes_total": 3117331
+  },
+  {
+   "key": "2024",
+   "labels": {
+    "112": "2024",
+    "130": "2024",
+    "268": "2024"
+   },
+   "competitions": [
+    {
+     "lid": 112,
+     "name": "Liga Profesional",
+     "season": "2024",
+     "file": "archive/2024/112.json",
+     "bytes": 264620,
+     "gz": 79321,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 378,
+      "finished": 378,
+      "details": 378,
+      "players": 936,
+      "teams": 28,
+      "xg_match_coverage": 0.458,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 130,
+     "name": "MLS",
+     "season": "2024",
+     "file": "archive/2024/130.json",
+     "bytes": 274942,
+     "gz": 81803,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 522,
+      "finished": 522,
+      "details": 522,
+      "players": 803,
+      "teams": 29,
+      "xg_match_coverage": 0.466,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 268,
+     "name": "Brasileirão",
+     "season": "2024",
+     "file": "archive/2024/268.json",
+     "bytes": 219192,
+     "gz": 65244,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 712,
+      "teams": 20,
+      "xg_match_coverage": 0.488,
+      "leaderboards": 32
+     }
+    }
+   ],
+   "gz_total": 226368,
+   "bytes_total": 758754
+  },
+  {
+   "key": "2025-26",
+   "labels": {
+    "10216": "2025/2026",
+    "140": "2025/2026",
+    "146": "2025/2026",
+    "40": "2025/2026",
+    "42": "2025/2026",
+    "47": "2025/2026",
+    "48": "2025/2026",
+    "53": "2025/2026",
+    "54": "2025/2026",
+    "55": "2025/2026",
+    "57": "2025/2026",
+    "61": "2025/2026",
+    "71": "2025/2026",
+    "73": "2025/2026",
+    "86": "2025/2026",
+    "87": "2025/2026"
+   },
+   "competitions": [
+    {
+     "lid": 10216,
+     "name": "Conference League",
+     "season": "2025/2026",
+     "file": "archive/2025-26/10216.json",
+     "bytes": 197985,
+     "gz": 62767,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 153,
+      "finished": 153,
+      "details": 153,
+      "players": 890,
+      "teams": 36,
+      "xg_match_coverage": 0.439,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 140,
+     "name": "Segunda División",
+     "season": "2025/2026",
+     "file": "archive/2025-26/140.json",
+     "bytes": 238485,
+     "gz": 69826,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 468,
+      "finished": 468,
+      "details": 468,
+      "players": 678,
+      "teams": 22,
+      "xg_match_coverage": 0.456,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 146,
+     "name": "2. Bundesliga",
+     "season": "2025/2026",
+     "file": "archive/2025-26/146.json",
+     "bytes": 174011,
+     "gz": 52906,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 540,
+      "teams": 18,
+      "xg_match_coverage": 0.479,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 40,
+     "name": "Pro League",
+     "season": "2025/2026",
+     "file": "archive/2025-26/40.json",
+     "bytes": 167036,
+     "gz": 50646,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 313,
+      "finished": 313,
+      "details": 313,
+      "players": 487,
+      "teams": 16,
+      "xg_match_coverage": 0.48,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 42,
+     "name": "Champions League",
+     "season": "2025/2026",
+     "file": "archive/2025-26/42.json",
+     "bytes": 205739,
+     "gz": 66714,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 189,
+      "finished": 189,
+      "details": 189,
+      "players": 879,
+      "teams": 36,
+      "xg_match_coverage": 0.469,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 47,
+     "name": "Premier League",
+     "season": "2025/2026",
+     "file": "archive/2025-26/47.json",
+     "bytes": 190208,
+     "gz": 58109,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 537,
+      "teams": 20,
+      "xg_match_coverage": 0.467,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 48,
+     "name": "Championship",
+     "season": "2025/2026",
+     "file": "archive/2025-26/48.json",
+     "bytes": 269376,
+     "gz": 80028,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 560,
+      "finished": 555,
+      "details": 555,
+      "players": 748,
+      "teams": 24,
+      "xg_match_coverage": 0.462,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 53,
+     "name": "Ligue 1",
+     "season": "2025/2026",
+     "file": "archive/2025-26/53.json",
+     "bytes": 175469,
+     "gz": 54460,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 551,
+      "teams": 18,
+      "xg_match_coverage": 0.453,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 54,
+     "name": "Bundesliga",
+     "season": "2025/2026",
+     "file": "archive/2025-26/54.json",
+     "bytes": 167035,
+     "gz": 51767,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 501,
+      "teams": 18,
+      "xg_match_coverage": 0.471,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 55,
+     "name": "Serie A",
+     "season": "2025/2026",
+     "file": "archive/2025-26/55.json",
+     "bytes": 198901,
+     "gz": 61530,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 586,
+      "teams": 20,
+      "xg_match_coverage": 0.448,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 57,
+     "name": "Eredivisie",
+     "season": "2025/2026",
+     "file": "archive/2025-26/57.json",
+     "bytes": 173141,
+     "gz": 52626,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 309,
+      "finished": 309,
+      "details": 309,
+      "players": 532,
+      "teams": 18,
+      "xg_match_coverage": 0.487,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 61,
+     "name": "Liga Portugal",
+     "season": "2025/2026",
+     "file": "archive/2025-26/61.json",
+     "bytes": 180085,
+     "gz": 54467,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 575,
+      "teams": 18,
+      "xg_match_coverage": 0.443,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 71,
+     "name": "Süper Lig",
+     "season": "2025/2026",
+     "file": "archive/2025-26/71.json",
+     "bytes": 176797,
+     "gz": 54888,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 306,
+      "finished": 306,
+      "details": 306,
+      "players": 570,
+      "teams": 18,
+      "xg_match_coverage": 0.461,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 73,
+     "name": "Europa League",
+     "season": "2025/2026",
+     "file": "archive/2025-26/73.json",
+     "bytes": 213415,
+     "gz": 68684,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 189,
+      "finished": 189,
+      "details": 189,
+      "players": 922,
+      "teams": 36,
+      "xg_match_coverage": 0.446,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 86,
+     "name": "Serie B",
+     "season": "2025/2026",
+     "file": "archive/2025-26/86.json",
+     "bytes": 203517,
+     "gz": 61200,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 390,
+      "finished": 390,
+      "details": 390,
+      "players": 588,
+      "teams": 20,
+      "xg_match_coverage": 0.469,
+      "leaderboards": 33
+     }
+    },
+    {
+     "lid": 87,
+     "name": "LaLiga",
+     "season": "2025/2026",
+     "file": "archive/2025-26/87.json",
+     "bytes": 201887,
+     "gz": 61671,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 602,
+      "teams": 20,
+      "xg_match_coverage": 0.446,
+      "leaderboards": 33
+     }
+    }
+   ],
+   "gz_total": 962289,
+   "bytes_total": 3133087
+  },
+  {
+   "key": "2025-Apertura",
+   "labels": {
+    "112": "2025 - Apertura"
+   },
+   "competitions": [
+    {
+     "lid": 112,
+     "name": "Liga Profesional",
+     "season": "2025 - Apertura",
+     "file": "archive/2025-Apertura/112.json",
+     "bytes": 226058,
+     "gz": 63340,
+     "nd": [
+      "cartellini",
+      "clean sheet",
+      "heatmap",
+      "rigori"
+     ],
+     "cov": {
+      "matches": 255,
+      "finished": 255,
+      "details": 255,
+      "players": 809,
+      "teams": 30,
+      "xg_match_coverage": 0.449,
+      "leaderboards": 0
+     }
+    }
+   ],
+   "gz_total": 63340,
+   "bytes_total": 226058
+  },
+  {
+   "key": "2025-Clausura",
+   "labels": {
+    "112": "2025 - Clausura"
+   },
+   "competitions": [
+    {
+     "lid": 112,
+     "name": "Liga Profesional",
+     "season": "2025 - Clausura",
+     "file": "archive/2025-Clausura/112.json",
+     "bytes": 219675,
+     "gz": 67527,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 255,
+      "finished": 255,
+      "details": 255,
+      "players": 850,
+      "teams": 30,
+      "xg_match_coverage": 0.451,
+      "leaderboards": 33
+     }
+    }
+   ],
+   "gz_total": 67527,
+   "bytes_total": 219675
+  },
+  {
+   "key": "2025",
+   "labels": {
+    "130": "2025",
+    "268": "2025"
+   },
+   "competitions": [
+    {
+     "lid": 130,
+     "name": "MLS",
+     "season": "2025",
+     "file": "archive/2025/130.json",
+     "bytes": 288546,
+     "gz": 86510,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 540,
+      "finished": 540,
+      "details": 540,
+      "players": 854,
+      "teams": 30,
+      "xg_match_coverage": 0.444,
+      "leaderboards": 32
+     }
+    },
+    {
+     "lid": 268,
+     "name": "Brasileirão",
+     "season": "2025",
+     "file": "archive/2025/268.json",
+     "bytes": 226207,
+     "gz": 67734,
+     "nd": [
+      "heatmap"
+     ],
+     "cov": {
+      "matches": 380,
+      "finished": 380,
+      "details": 380,
+      "players": 747,
+      "teams": 20,
+      "xg_match_coverage": 0.469,
+      "leaderboards": 33
+     }
+    }
+   ],
+   "gz_total": 154244,
+   "bytes_total": 514753
+  }
+ ]
+}
